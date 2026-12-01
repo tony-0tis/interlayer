@@ -1,31 +1,32 @@
 {
   "name": "interlayer",
-  "version": "0.14.0",
+  "version": "0.15.1",
   "description": "Minimalistic and fast ES6 Node.js web server with file monitor",
   "main": "index.js",
   "dependencies": {
     "JSV": "^4.0.2",
-    "async": "^3.2.6",
-    "formidable": "^3.5.4",
+    "async": "^3.2.5",
+    "formidable": "^3.5.1",
     "mailgun-js": "^0.22.0",
     "mysql": "^2.18.1",
-    "pg": "^8.23.1",
-    "redis": "^6.4.0",
+    "nodemailer": "^10.3.1",
+    "pg": "^8.11.5",
+    "redis": "^4.6.13",
     "sparkpost": "^2.0.1",
-    "ws": "^8.23.1"
+    "ws": "^8.16.0"
   },
   "devDependencies": {
-    "chai": "^6.3.0",
-    "eslint": "^10.16.0",
+    "chai": "^5.1.0",
+    "eslint": "^9.0.0",
     "eslint-config-google": "^0.14.0",
-    "mocha": "^12.0.3",
-    "nyc": "^18.0.0",
-    "rewire": "^9.0.1",
-    "sinon": "^22.1.0"
+    "mocha": "^10.4.0",
+    "nyc": "^15.1.0",
+    "rewire": "^7.0.0",
+    "sinon": "^17.0.1"
   },
   "scripts": {
     "test": "./run_tests.sh",
-    "t": "./node_modules/.bin/nyc ./node_modules/.bin/mocha --exit --check-leaks --recursive",
+    "t": "./node_modules/.bin/nyc ./node_modules/.bin/mocha --exit --check-leaks 'test/**/test_*.js'",
     "postinstall": "node postinstall.js",
     "p": "npm publish",
     "patch": "./patch.sh",
